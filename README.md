@@ -1,2 +1,3 @@
 # Amplify Agency
-Nouvelle plateforme commerciale, créée indépendamment de l'ancien site.
+Nouvelle vitrine indépendante. npm install && npm run build. Vercel: build npm run build, output dist. Supabase: créer un projet dédié, appliquer supabase/migrations/001_agency.sql, configurer SUPABASE_URL et SUPABASE_PUBLISHABLE_KEY sur Vercel; créer un utilisateur vérifié via Auth, l'ajouter à amplify_admins. Configurer les URL de redirection Auth /mot-de-passe-oublie. Aucun secret dans GitHub. Le catalogue est statique dans cette version; CMS, portail client, notifications, protections anti-abus avancées et vérification des droits vidéo restent à réaliser.
+Les 12 références sont conservées; seuls les quatre titres documentés sont présentés dans la préversion, à vérifier avant publication officielle. Les logos fournis ont inspiré le pictogramme vectoriel et le mot-symbole actualisé.

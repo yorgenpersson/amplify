@@ -1,0 +1,849 @@
+[
+  {
+    "code": "V01",
+    "name": "Essential Video",
+    "price": 100,
+    "unit": "Par vidéo",
+    "description": "Animation simple et communication courte ; préciser contenu et durée"
+  },
+  {
+    "code": "V02",
+    "name": "Signature Video — Standard",
+    "price": 150,
+    "unit": "Par vidéo",
+    "description": "Motion plus élaboré ; scénario, narration et sound design selon périmètre"
+  },
+  {
+    "code": "V03",
+    "name": "Enterprise Video — Premium",
+    "price": 300,
+    "unit": "Par vidéo",
+    "description": "Production avancée, storytelling et direction créative selon projet"
+  },
+  {
+    "code": "V04",
+    "name": "Short / Reel / TikTok simple",
+    "price": 40,
+    "unit": "Par vidéo",
+    "description": "Contenu vertical court"
+  },
+  {
+    "code": "V05",
+    "name": "Motion design en pack",
+    "price": 150,
+    "unit": "Par vidéo, volume à définir",
+    "description": "Série de vidéos ; quantité et scope à valider"
+  },
+  {
+    "code": "V06",
+    "name": "Vidéo de présentation d'entreprise",
+    "price": 350,
+    "unit": "Dès",
+    "description": "Présentation corporate des activités et bénéfices"
+  },
+  {
+    "code": "V07",
+    "name": "Explainer SaaS avancé",
+    "price": 500,
+    "unit": "Dès",
+    "description": "Explication structurée d'une plateforme ou d'un workflow complexe"
+  },
+  {
+    "code": "V08",
+    "name": "Démo d'application mobile",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Présentation des fonctionnalités et parcours de l'application"
+  },
+  {
+    "code": "V08-B",
+    "name": "Mini-tutoriel vidéo",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Explication ciblée d'une procédure ou fonctionnalité"
+  },
+  {
+    "code": "V09",
+    "name": "Spot publicitaire avec tournage et montage",
+    "price": 500,
+    "unit": "Dès",
+    "description": "Production avec captation et postproduction selon devis"
+  },
+  {
+    "code": "V10",
+    "name": "Spot publicitaire généré par IA",
+    "price": 50,
+    "unit": "Dès",
+    "description": "Création audiovisuelle assistée par IA selon complexité"
+  },
+  {
+    "code": "V10-B",
+    "name": "Scène vidéo IA individuelle",
+    "price": 40,
+    "unit": "Dès",
+    "description": "Production d'une scène spécifique"
+  },
+  {
+    "code": "V11",
+    "name": "Vidéo de lancement de produit",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Annonce et présentation d'un nouveau produit ou service"
+  },
+  {
+    "code": "V12",
+    "name": "Montage vidéo court",
+    "price": 65,
+    "unit": "Dès",
+    "description": "Montage de contenus existants"
+  },
+  {
+    "code": "V13",
+    "name": "Découpage de vidéo longue en shorts",
+    "price": 15,
+    "unit": "Par extrait",
+    "description": "Sélection et montage d'extraits issus de rushes longs"
+  },
+  {
+    "code": "V14",
+    "name": "Animation de logo",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Mise en mouvement d'un logo fourni"
+  },
+  {
+    "code": "V15",
+    "name": "Animation de packaging / packshot 3D",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Présentation animée d'un produit ou emballage"
+  },
+  {
+    "code": "V16",
+    "name": "Modélisation d'objet 3D simple",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Création d'un modèle selon références et complexité"
+  },
+  {
+    "code": "V17",
+    "name": "Sous-titrage simple",
+    "price": 30,
+    "unit": "Par vidéo courte",
+    "description": "Transcription et sous-titres selon langue et source"
+  },
+  {
+    "code": "V17-B",
+    "name": "Sous-titres animés dynamiques",
+    "price": 50,
+    "unit": "Par vidéo courte",
+    "description": "Sous-titres avec animation et rythme"
+  },
+  {
+    "code": "V18",
+    "name": "Voix off IA courte",
+    "price": 10,
+    "unit": "Par voix off",
+    "description": "Narration IA courte selon texte et langue"
+  },
+  {
+    "code": "V19",
+    "name": "Étalonnage et postproduction",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Traitement et finition de contenu audiovisuel"
+  },
+  {
+    "code": "V20",
+    "name": "Script publicitaire court",
+    "price": 40,
+    "unit": "Par script",
+    "description": "Rédaction de scénario publicitaire court"
+  },
+  {
+    "code": "V20-B",
+    "name": "Storyboard",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Découpage et préparation de scènes"
+  },
+  {
+    "code": "V21",
+    "name": "Interview / témoignage filmé",
+    "price": 300,
+    "unit": "Dès",
+    "description": "Captation d'entretien selon conditions convenues"
+  },
+  {
+    "code": "V21-A",
+    "name": "Tournage demi-journée",
+    "price": 500,
+    "unit": "Tournage seul",
+    "description": "Captation seule ; montage non inclus implicitement"
+  },
+  {
+    "code": "V21-B",
+    "name": "Tournage journée complète",
+    "price": 1000,
+    "unit": "Tournage seul",
+    "description": "Captation seule ; montage non inclus implicitement"
+  },
+  {
+    "code": "V22",
+    "name": "Vidéo institutionnelle / documentaire",
+    "price": 2500,
+    "unit": "Dès",
+    "description": "Production structurée avec périmètre spécifique"
+  },
+  {
+    "code": "V23",
+    "name": "Format vidéo supplémentaire",
+    "price": 50,
+    "unit": "Par adaptation simple",
+    "description": "Déclinaison d'une création existante ; pas une nouvelle production"
+  },
+  {
+    "code": "V23-B",
+    "name": "Version publicitaire remontée",
+    "price": 50,
+    "unit": "Dès",
+    "description": "Nouvelle version de montage d'une vidéo existante"
+  },
+  {
+    "code": "V23-C",
+    "name": "Adaptation linguistique avec voix off",
+    "price": null,
+    "unit": "Sur devis",
+    "description": "Traduction, narration, synchronisation et adaptation à évaluer"
+  },
+  {
+    "code": "G01",
+    "name": "Flyer publicitaire",
+    "price": 15,
+    "unit": "Par visuel",
+    "description": "Communication promotionnelle"
+  },
+  {
+    "code": "G02",
+    "name": "Affiche événementielle simple",
+    "price": 15,
+    "unit": "Par visuel",
+    "description": "Annonce d'événement"
+  },
+  {
+    "code": "G03",
+    "name": "Visuel réseaux sociaux",
+    "price": 15,
+    "unit": "Par visuel",
+    "description": "Contenu statique pour un canal social"
+  },
+  {
+    "code": "G04",
+    "name": "Visuels récurrents en abonnement",
+    "price": 10,
+    "unit": "Par visuel, volume confirmé",
+    "description": "Engagement récurrent ; non applicable automatiquement à l'unité"
+  },
+  {
+    "code": "G05",
+    "name": "Logo simple",
+    "price": 70,
+    "unit": "Dès",
+    "description": "Création d'un logo"
+  },
+  {
+    "code": "G06",
+    "name": "Logo + branding",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Logo et première direction d'identité"
+  },
+  {
+    "code": "G07",
+    "name": "Branding complet",
+    "price": 250,
+    "unit": "Dès",
+    "description": "Système d'identité et déclinaisons à définir"
+  },
+  {
+    "code": "G08",
+    "name": "Flyer animé",
+    "price": 40,
+    "unit": "Dès",
+    "description": "Mise en mouvement d'un visuel"
+  },
+  {
+    "code": "G09",
+    "name": "Carte de visite",
+    "price": 25,
+    "unit": "Design seul",
+    "description": "Conception, impression non incluse"
+  },
+  {
+    "code": "G10",
+    "name": "Carrousel Instagram / LinkedIn",
+    "price": 45,
+    "unit": "Dès, 5 slides",
+    "description": "Cinq pages ; extension à chiffrer"
+  },
+  {
+    "code": "G11",
+    "name": "Brochure commerciale",
+    "price": 80,
+    "unit": "Dès",
+    "description": "Mise en page de contenu commercial"
+  },
+  {
+    "code": "G12",
+    "name": "Catalogue de produits",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Catalogue, volume à préciser"
+  },
+  {
+    "code": "G13",
+    "name": "Profil d'entreprise",
+    "price": 500,
+    "unit": "Dès",
+    "description": "Présentation des activités et références"
+  },
+  {
+    "code": "G14",
+    "name": "Présentation PowerPoint professionnelle",
+    "price": 80,
+    "unit": "Dès, 10 slides",
+    "description": "Dix diapositives ; contenu et extension à définir"
+  },
+  {
+    "code": "G15",
+    "name": "Calendrier personnalisé",
+    "price": 60,
+    "unit": "Design seul",
+    "description": "Impression non incluse"
+  },
+  {
+    "code": "G16",
+    "name": "Design de packaging",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Conception à partir des gabarits produit"
+  },
+  {
+    "code": "G17",
+    "name": "Étiquette produit",
+    "price": 50,
+    "unit": "Dès",
+    "description": "Mentions réglementaires à valider par le client"
+  },
+  {
+    "code": "G18",
+    "name": "Maquette / mockup produit",
+    "price": 30,
+    "unit": "Dès",
+    "description": "Présentation d'un produit ou design en situation"
+  },
+  {
+    "code": "G19",
+    "name": "Bannière publicitaire simple",
+    "price": 20,
+    "unit": "Par visuel",
+    "description": "Visuel selon emplacement et format"
+  },
+  {
+    "code": "G20",
+    "name": "Charte graphique indépendante",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Règles d'utilisation d'une identité"
+  },
+  {
+    "code": "G21",
+    "name": "Naming et création de slogan",
+    "price": 75,
+    "unit": "Dès",
+    "description": "Recherche de nom ou signature ; disponibilité juridique distincte"
+  },
+  {
+    "code": "P01",
+    "name": "Photographie professionnelle",
+    "price": 150,
+    "unit": "Dès, par séance",
+    "description": "Sujet, lieu et livrables à cadrer"
+  },
+  {
+    "code": "P02",
+    "name": "Shooting photo de produits",
+    "price": 100,
+    "unit": "Dès, pack à définir",
+    "description": "Nombre de produits et angles à préciser"
+  },
+  {
+    "code": "P03",
+    "name": "Shooting corporate",
+    "price": 300,
+    "unit": "Dès, par séance",
+    "description": "Équipe, locaux ou portraits"
+  },
+  {
+    "code": "P04",
+    "name": "Image publicitaire générée par IA",
+    "price": 10,
+    "unit": "Par image",
+    "description": "Création selon brief et références"
+  },
+  {
+    "code": "P05",
+    "name": "Création de mannequin virtuel",
+    "price": 60,
+    "unit": "Dès, par identité visuelle",
+    "description": "Personnage cohérent, variations à préciser"
+  },
+  {
+    "code": "P06",
+    "name": "Mise en scène publicitaire de produit",
+    "price": 35,
+    "unit": "Dès, par image",
+    "description": "Présentation commerciale du produit"
+  },
+  {
+    "code": "P07",
+    "name": "Retouche photo professionnelle",
+    "price": 10,
+    "unit": "Dès, par image",
+    "description": "Finition selon complexité"
+  },
+  {
+    "code": "P08",
+    "name": "Détourage / suppression du fond",
+    "price": 5,
+    "unit": "Par image",
+    "description": "Isolation du sujet"
+  },
+  {
+    "code": "P09",
+    "name": "Amélioration de résolution",
+    "price": 5,
+    "unit": "Par image",
+    "description": "Agrandissement ; récupération parfaite de détails non garantie"
+  },
+  {
+    "code": "P10",
+    "name": "Catalogue photos e-commerce",
+    "price": 100,
+    "unit": "Dès, pack à définir",
+    "description": "Série cohérente pour fiches produits"
+  },
+  {
+    "code": "M01",
+    "name": "Stratégie de communication",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Objectifs, audiences, messages et canaux"
+  },
+  {
+    "code": "M02",
+    "name": "Audit marketing digital",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Analyse de présence et recommandations"
+  },
+  {
+    "code": "M03",
+    "name": "Direction artistique et créative",
+    "price": 150,
+    "unit": "Dès, par projet",
+    "description": "Concept et cohérence du projet"
+  },
+  {
+    "code": "M04",
+    "name": "Gestion éditoriale des réseaux sociaux",
+    "price": 90,
+    "unit": "Dès, par mois",
+    "description": "Fréquence et plateformes à définir"
+  },
+  {
+    "code": "M05",
+    "name": "Community management / modération",
+    "price": 100,
+    "unit": "Dès, par mois",
+    "description": "Interactions et couverture à convenir"
+  },
+  {
+    "code": "M06",
+    "name": "Calendrier éditorial",
+    "price": 50,
+    "unit": "Par mois",
+    "description": "Planification de publications"
+  },
+  {
+    "code": "M07",
+    "name": "Rédaction de contenu publicitaire",
+    "price": 15,
+    "unit": "Par texte court",
+    "description": "Texte promotionnel ciblé"
+  },
+  {
+    "code": "M08",
+    "name": "Pilotage Facebook Ads",
+    "price": 100,
+    "unit": "Par mois, hors diffusion",
+    "description": "Gestion de campagnes Facebook"
+  },
+  {
+    "code": "M09",
+    "name": "Pilotage Instagram Ads",
+    "price": 100,
+    "unit": "Par mois, hors diffusion",
+    "description": "Gestion de campagnes Instagram"
+  },
+  {
+    "code": "M10",
+    "name": "Configuration d'une campagne Meta Ads",
+    "price": 60,
+    "unit": "Par campagne, hors diffusion",
+    "description": "Paramétrage ; suivi continu à préciser"
+  },
+  {
+    "code": "M11",
+    "name": "Stratégie de lancement d'application",
+    "price": 200,
+    "unit": "Dès",
+    "description": "Audiences, messages et plan de lancement"
+  },
+  {
+    "code": "M12",
+    "name": "Pack de lancement de produit",
+    "price": 420,
+    "unit": "Dès",
+    "description": "Livrables à définir par devis"
+  },
+  {
+    "code": "M13",
+    "name": "Campagne de notoriété",
+    "price": 250,
+    "unit": "Dès, hors diffusion",
+    "description": "Visibilité, sans garantie de résultats"
+  },
+  {
+    "code": "M14",
+    "name": "Campagne de génération de prospects",
+    "price": 250,
+    "unit": "Dès, hors diffusion",
+    "description": "Acquisition de demandes commerciales"
+  },
+  {
+    "code": "M15",
+    "name": "Communication mensuelle complète",
+    "price": 350,
+    "unit": "Dès, par mois",
+    "description": "Volume et gestion selon offre personnalisée"
+  },
+  {
+    "code": "M16",
+    "name": "Création / optimisation de page professionnelle",
+    "price": 50,
+    "unit": "Par page",
+    "description": "Paramétrage et optimisation d'une page"
+  },
+  {
+    "code": "M17",
+    "name": "Marketing événementiel",
+    "price": 300,
+    "unit": "Dès",
+    "description": "Communication autour d'un événement"
+  },
+  {
+    "code": "M18",
+    "name": "Communication pour églises et ministères",
+    "price": 150,
+    "unit": "Dès, par mois",
+    "description": "Accompagnement, volume à convenir"
+  },
+  {
+    "code": "W01",
+    "name": "Site vitrine (3 à 5 pages)",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Site de présentation, intégrations selon scope"
+  },
+  {
+    "code": "W02",
+    "name": "Landing page",
+    "price": 100,
+    "unit": "Dès",
+    "description": "Page orientée vers une action ou campagne"
+  },
+  {
+    "code": "W03",
+    "name": "Page de vente",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Offre, argumentaire et conversion"
+  },
+  {
+    "code": "W04",
+    "name": "Boutique e-commerce",
+    "price": 300,
+    "unit": "Dès",
+    "description": "Catalogue, panier, commandes et administration selon scope"
+  },
+  {
+    "code": "W05",
+    "name": "Site institutionnel",
+    "price": 1000,
+    "unit": "Dès",
+    "description": "Organisation, contenu et fonctions spécifiques"
+  },
+  {
+    "code": "W06",
+    "name": "Refonte légère de site web",
+    "price": 350,
+    "unit": "Dès",
+    "description": "Modernisation ciblée après audit"
+  },
+  {
+    "code": "W07",
+    "name": "Bio-link personnalisé",
+    "price": 90,
+    "unit": "Dès",
+    "description": "Page de liens et informations utiles"
+  },
+  {
+    "code": "W08",
+    "name": "Plateforme SaaS / MVP",
+    "price": 2500,
+    "unit": "Dès",
+    "description": "Première version fonctionnelle d'un logiciel en ligne"
+  },
+  {
+    "code": "W09",
+    "name": "Application web",
+    "price": 1500,
+    "unit": "Dès",
+    "description": "Application adaptée au besoin métier"
+  },
+  {
+    "code": "W10",
+    "name": "Application mobile Android / iOS",
+    "price": 2500,
+    "unit": "Dès",
+    "description": "Systèmes, publication et fonctions à préciser"
+  },
+  {
+    "code": "W11",
+    "name": "PWA installable",
+    "price": 800,
+    "unit": "Dès",
+    "description": "Application web installable selon navigateur"
+  },
+  {
+    "code": "W12",
+    "name": "Dashboard administratif",
+    "price": 500,
+    "unit": "Dès",
+    "description": "Données, rôles et actions à définir"
+  },
+  {
+    "code": "W13",
+    "name": "CRM personnalisé",
+    "price": 1200,
+    "unit": "Dès",
+    "description": "Suivi clients et prospects adapté"
+  },
+  {
+    "code": "W14",
+    "name": "Logiciel de gestion d'entreprise",
+    "price": 1500,
+    "unit": "Dès",
+    "description": "Modules, rôles et processus à cadrer"
+  },
+  {
+    "code": "W15",
+    "name": "Plateforme de réservation / RDV",
+    "price": 800,
+    "unit": "Dès",
+    "description": "Disponibilités, réservations et notifications"
+  },
+  {
+    "code": "W16",
+    "name": "Marketplace",
+    "price": 2500,
+    "unit": "Dès",
+    "description": "Vendeurs, acheteurs, transactions et modération"
+  },
+  {
+    "code": "W17",
+    "name": "Intégration de paiement",
+    "price": 300,
+    "unit": "Dès",
+    "description": "Fournisseur autorisé, accès et frais à vérifier"
+  },
+  {
+    "code": "W18",
+    "name": "Intégration Mobile Money",
+    "price": 300,
+    "unit": "Dès",
+    "description": "API, pays, opérateurs et compte marchand à vérifier"
+  },
+  {
+    "code": "W19",
+    "name": "UI/UX (3 à 5 écrans)",
+    "price": 200,
+    "unit": "Dès",
+    "description": "Conception de parcours ; développement non implicite"
+  },
+  {
+    "code": "W20",
+    "name": "Prototype interactif",
+    "price": 250,
+    "unit": "Dès",
+    "description": "Prototype de validation, pas nécessairement application opérationnelle"
+  },
+  {
+    "code": "W21",
+    "name": "Maintenance web de base",
+    "price": 40,
+    "unit": "Dès, par mois",
+    "description": "Niveau de service selon contrat"
+  },
+  {
+    "code": "W22",
+    "name": "Hébergement et gestion technique",
+    "price": 30,
+    "unit": "Par mois, hors frais tiers",
+    "description": "Gestion ; coût fournisseur à préciser"
+  },
+  {
+    "code": "W23",
+    "name": "Audit / optimisation de plateforme",
+    "price": 150,
+    "unit": "Dès",
+    "description": "Analyse et améliorations ciblées"
+  },
+  {
+    "code": "W24",
+    "name": "Correction de bugs",
+    "price": 50,
+    "unit": "Dès, par intervention",
+    "description": "Intervention après diagnostic"
+  },
+  {
+    "code": "W25",
+    "name": "Développement d'API / intégrations",
+    "price": 300,
+    "unit": "Dès",
+    "description": "Connexion de systèmes selon accès et faisabilité"
+  },
+  {
+    "code": "A01",
+    "name": "Chatbot WhatsApp IA",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A01-S",
+    "name": "Support chatbot IA",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A02",
+    "name": "Assistant commercial IA",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A03",
+    "name": "Assistant IA service client",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A04",
+    "name": "Agent vocal IA",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A05",
+    "name": "Agent IA de prise de rendez-vous",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A06",
+    "name": "Automatisation d'entreprise",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A07",
+    "name": "Automatisation de facturation",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A08",
+    "name": "Automatisation marketing",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A09",
+    "name": "Intégration IA dans une plateforme",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A10",
+    "name": "Base de connaissances IA",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A11",
+    "name": "Installation / configuration IA locale",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A12",
+    "name": "Développement de serveur MCP",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A13",
+    "name": "Automatisation de production vidéo",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A14",
+    "name": "Outil IA personnalisé",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  },
+  {
+    "code": "A15",
+    "name": "Connexion et automatisation entre logiciels",
+    "price": null,
+    "unit": "Étude personnalisée",
+    "description": "Étude sur mesure selon votre contexte."
+  }
+]
